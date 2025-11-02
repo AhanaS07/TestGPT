@@ -953,3 +953,7 @@ For issues or questions:
 **Test Coverage:** 30+ comprehensive tests, 0 failures
 **API Status:** 10/12 endpoints operational (83%)
 **Browser Support:** All browsers working (Chrome, Safari, Firefox)
+
+---
+
+Built by: Ahana Srinath, Sky Singh
